@@ -1,4 +1,4 @@
-name: Update Croatia promotions
+name: Update Croatia prices and promotions
 on:
   schedule:
     - cron: '17 8 * * *'
@@ -6,12 +6,12 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: croatia-promotion-scan
+  group: croatia-price-and-promotion-scan
   cancel-in-progress: false
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,7 +22,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y poppler-utils
           python -m pip install 'lxml>=5,<7'
-      - name: Scan Croatia promotion sources
+      - name: Scan Croatia promotions
+        id: promotions
+        continue-on-error: true
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
@@ -31,9 +33,23 @@ jobs:
           else
             python scripts/scan_promotions.py
           fi
-      - name: Publish updated snapshot
+      - name: Scan Croatia retail prices
+        id: prices
+        continue-on-error: true
+        env:
+          EVENT_NAME: ${{ github.event_name }}
         run: |
-          git add promotions/scan-data.js
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            python scripts/scan_prices.py --force
+          else
+            python scripts/scan_prices.py
+          fi
+      - name: Publish updated snapshots
+        run: |
+          git add promotions/scan-data.js catalog.js
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='promotion-scan[bot]' -c user.email='promotion-scan[bot]@users.noreply.github.com' commit -m 'Refresh Croatia promotions'
+          git -c user.name='promotion-scan[bot]' -c user.email='promotion-scan[bot]@users.noreply.github.com' commit -m 'Refresh Croatia prices and promotions'
           git push
+      - name: Report scan failures
+        if: steps.promotions.outcome == 'failure' || steps.prices.outcome == 'failure'
+        run: exit 1

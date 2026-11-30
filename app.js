@@ -1,7 +1,7 @@
 'use strict';
 
 const byId = (id) => document.getElementById(id);
-const { rows, checkedOn } = window.croatiaCatalog;
+const { rows, checkedOn, priceScan } = window.croatiaCatalog;
 const categories = { all: '全部车型', SC: 'SC 踏板', MC: 'MC 跨骑', ADV: 'ADV 探险', NK: 'NK 街车', Sport: 'Sport 仿赛', CLC: 'CLC 巡航', 'Dual Sport': 'Dual Sport' };
 const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'EUR', minimumFractionDigits: 0, maximumFractionDigits: 2 });
 const percent = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 1 });
@@ -143,7 +143,7 @@ function modelCard(row) {
   const body = element('div', null, 'model-body');
   body.append(element('p', row.brand, 'model-brand'), element('h4', model, 'model-title'));
   body.append(element('p', row.quote ? money.format(row.quote.price) : '待核对', row.quote ? 'model-price' : 'model-price unpriced'));
-  if (row.quote) body.append(element('p', row.quote.version + ' · ' + row.quote.kind, 'model-version'));
+  if (row.quote) body.append(element('p', row.quote.version + ' · ' + row.quote.kind + ' · 核对 ' + (row.quote.checkedOn || checkedOn), 'model-version'));
   const stats = element('dl', null, 'model-stats');
   const metrics = [['登记量', number.format(row.units) + ' 台'], ['段内份额', percent.format(row.share)]];
   if (row.rank != null) metrics.push(['段内排名', '第 ' + row.rank + ' 名']);
@@ -223,7 +223,7 @@ function updateComparison() {
 function applyComparisonQuote(side) {
   const quote = rows.find((row) => row.id === byId(side + '-model').value)?.quote;
   byId(side + '-price').value = quote?.price ?? '';
-  byId(side + '-version').textContent = quote ? quote.version + ' · ' + quote.kind : '';
+  byId(side + '-version').textContent = quote ? quote.version + ' · ' + quote.kind + ' · 核对 ' + (quote.checkedOn || checkedOn) : '';
   if (side === 'rival') byId('rival-new-price').value = quote?.price ?? '';
   updateComparison();
 }
@@ -245,7 +245,7 @@ async function exportRows(selection, filename) {
   const headers = ['车辆大类', '车型类别', '排量段', '登记车型', '登记量（台）', '段内份额', '段内车型排名', '当地价（EUR）', '报价版本', '报价口径', '来源', '报价链接', '核对日期', '备注'];
   const data = selection.map((row) => [row.vehicle, row.category === 'SC' ? '踏板' : row.category, row.band, row.model,
     row.units, percent.format(row.share), row.rank, row.quote?.price, row.quote?.version, row.quote?.kind,
-    row.quote?.publisher, row.quote?.url, row.quote ? checkedOn : null, row.note]);
+    row.quote?.publisher, row.quote?.url, row.quote ? (row.quote.checkedOn || checkedOn) : null, row.note]);
   const download = byId('download');
   byId('export-status').textContent = '正在生成 Excel…';
   try {
@@ -264,13 +264,15 @@ async function exportRows(selection, filename) {
 }
 
 byId('coverage').textContent = rows.length + ' 个登记车型 · ' + rows.filter((row) => row.quote).length
-  + ' 个有报价或参考价 · 核对日期 ' + checkedOn + ' · EUR';
+  + ' 个有报价或参考价 · EUR' + (priceScan
+    ? ' · 最近价格抓取 ' + priceScan.checkedOn + ' · 核对 ' + priceScan.matched + '/' + priceScan.total + ' 款 · 下次 ' + priceScan.nextDate
+    : ' · 初始报价核对 ' + checkedOn);
 for (const id of ['band', 'query', 'sort']) byId(id).addEventListener('input', render);
 byId('removed').addEventListener('click', () => byId('removed-dialog').showModal());
 byId('restore-all').addEventListener('click', () => updateRemoved(null, false));
 byId('export-all').addEventListener('click', () => exportRows(visibleRows(), '克罗地亚车型报价_全部'));
 byId('export-filtered').addEventListener('click', () => exportRows(matches(), '克罗地亚车型报价_筛选'));
-byId('compare-date').textContent = '报价核对日 ' + checkedOn;
+byId('compare-date').textContent = '见各车型报价核对日';
 for (const id of ['own', 'rival']) {
   byId(id + '-model').addEventListener('change', () => applyComparisonQuote(id));
   byId(id + '-price').addEventListener('input', () => {
