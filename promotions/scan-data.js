@@ -59,7 +59,9 @@ const promotionScan = {
       "discount": 400,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Piaggio Beverly 310 – 400 € popusta + prtljažnik na poklon 25th Anniversary 特别版除外。",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Piaggio",
@@ -74,7 +76,9 @@ const promotionScan = {
       "discount": 500,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Piaggio Beverly 400 – 500 € popusta + prtljažnik na poklon 25th Anniversary 特别版除外。",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Piaggio",
@@ -89,7 +93,9 @@ const promotionScan = {
       "discount": 300,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Piaggio Medley 125 i Medley 200 sada su dostupni uz 300 € popusta.",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Piaggio",
@@ -104,7 +110,9 @@ const promotionScan = {
       "discount": 250,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Iskoristite 250 € popusta na Piaggio Liberty modele sa zalihe, osim verzije od 50 ccm.",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Piaggio",
@@ -119,7 +127,9 @@ const promotionScan = {
       "discount": 500,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Piaggio MP3 310 – 500 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Piaggio",
@@ -134,7 +144,9 @@ const promotionScan = {
       "discount": 500,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Piaggio MP3 530 – 500 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -149,7 +161,9 @@ const promotionScan = {
       "discount": 1000,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia SR GT 125 i SR GT 200 – 1.000 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -164,7 +178,9 @@ const promotionScan = {
       "discount": null,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia SR GT 400 – originalni prtljažnik i nosač na poklon Uz kupnju modela SR GT 400 dobivate originalni prtljažnik i nosač ukupne vrijednosti 300 €. Dodatna praktičnost za svakodnevne obveze, putovanja i sve situacije u kojima je dobro imati više prostora za prtljagu.",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -179,7 +195,9 @@ const promotionScan = {
       "discount": 300,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia RX i SX – 300 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -194,7 +212,9 @@ const promotionScan = {
       "discount": 800,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia RS 125 i Tuono 125 – 800 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -209,7 +229,9 @@ const promotionScan = {
       "discount": 500,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia RS 457 i Tuono 457 – 500 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -224,7 +246,9 @@ const promotionScan = {
       "discount": 1000,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia RS 660 i Tuono 660 – 1.000 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -239,7 +263,9 @@ const promotionScan = {
       "discount": 1500,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia Tuareg – svi modeli – 1.500 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Aprilia",
@@ -254,7 +280,9 @@ const promotionScan = {
       "discount": 1500,
       "summary": "仅适用参与活动的门店库存，具体车型和赠品以原文为准。",
       "originalText": "Aprilia V4 – svi modeli – 1.500 € popusta",
-      "timing": "库存与活动截止日期需向门店确认"
+      "timing": "库存与活动截止日期需向门店确认",
+      "remoteImage": "https://www.moto-mondo.hr/wp-content/uploads/2026/10/Moto-Mondo-Zagreb_-Urban-Ride-Deals.png",
+      "imageCaption": "活动来源配图"
     },
     {
       "brand": "Yamaha",
@@ -270,7 +298,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -286,7 +316,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -302,7 +334,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -318,7 +352,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -334,7 +370,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -350,7 +388,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -366,7 +406,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -382,7 +424,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -398,7 +442,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -414,7 +460,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -430,7 +478,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -446,7 +496,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -462,7 +514,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -478,7 +532,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -494,7 +550,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -510,7 +568,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -526,7 +586,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -542,7 +604,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -558,7 +622,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -574,7 +640,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -590,7 +658,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -606,7 +676,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -622,7 +694,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -638,7 +712,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -654,7 +730,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -670,7 +748,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -686,7 +766,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -702,7 +784,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Yamaha",
@@ -718,7 +802,9 @@ const promotionScan = {
       "priceUrl": "https://yamaha-centar.hr/wp-content/uploads/2026/09/PTW_MC-SC_CRO_JESENSKA_MPC.pdf",
       "end": "2026-12-21",
       "type": "现金优惠",
-      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。"
+      "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
+      "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
+      "imageCaption": "活动海报"
     },
     {
       "brand": "Zontes",
@@ -782,7 +868,8 @@ const promotionScan = {
       "price": 5790,
       "end": "2026-12-25",
       "summary": "克罗地亚官网公示欧元价（含 PDV），库存及成交条件以当地报价为准。",
-      "remoteImage": null
+      "remoteImage": "https://www.cfmoto.hr/storage/transformed_images/product/271746/450-mt-romaniacs-jpg-piwie-1787918053_354x354.webp",
+      "imageCaption": "官网车型图"
     },
     {
       "brand": "Kawasaki",
@@ -796,7 +883,9 @@ const promotionScan = {
       "original": 5490.0,
       "price": 5200.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-z125-a1-green-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -810,7 +899,9 @@ const promotionScan = {
       "original": 7150.0,
       "price": 6990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/11/kwasaki-kle-500-GREY-STD-2026-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -824,7 +915,9 @@ const promotionScan = {
       "original": 7690.0,
       "price": 7290.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/Kawasali-Eliminator-500-my24-black-2-500x375.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -838,7 +931,9 @@ const promotionScan = {
       "original": 7950.0,
       "price": 7750.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/11/kwasaki-kle-500-SE-GREEN-2026-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -852,7 +947,9 @@ const promotionScan = {
       "original": 7890.0,
       "price": 7790.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/Kawasaki-ninja-500-se-2027-grey-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -866,7 +963,9 @@ const promotionScan = {
       "original": 8450.0,
       "price": 8250.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/10/Kawasaki-KLE-500SE-Smartride-white-2-600x600-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -880,7 +979,9 @@ const promotionScan = {
       "original": 5490.0,
       "price": 5290.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/11/Kawasaki-W230-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -894,7 +995,9 @@ const promotionScan = {
       "original": 6100.0,
       "price": 5900.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/11/Kawasaki-Meguro-S1-230-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -908,7 +1011,9 @@ const promotionScan = {
       "original": 6850.0,
       "price": 6550.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/Kawasaki-Z500-GREEN-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -922,7 +1027,9 @@ const promotionScan = {
       "original": 7250.0,
       "price": 6950.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/Kawasaki-Z500-SE-grey-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -936,7 +1043,9 @@ const promotionScan = {
       "original": 14490.0,
       "price": 8190.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/KAWASAKI-Z7-Hybrid-SE-2-500x375.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -950,7 +1059,9 @@ const promotionScan = {
       "original": 8590.0,
       "price": 8290.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/01/Kawasaki-Z650S-black-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -964,7 +1075,9 @@ const promotionScan = {
       "original": 9350.0,
       "price": 8790.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/02/Kawasaki-Z650RS-BLACK-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -978,7 +1091,9 @@ const promotionScan = {
       "original": 11190.0,
       "price": 10790.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/02/Kawasaki-Z900-black-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -992,7 +1107,9 @@ const promotionScan = {
       "original": 12035.0,
       "price": 11554.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/11/kawasaki-w800-2023-blue-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1006,7 +1123,9 @@ const promotionScan = {
       "original": 13100.0,
       "price": 12890.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2021/09/kawasaki-z900se-black-green-2025-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1020,7 +1139,9 @@ const promotionScan = {
       "original": 15390.0,
       "price": 14590.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2018/12/kawasaki-z900RS-purple-2025-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1034,7 +1155,9 @@ const promotionScan = {
       "original": 16500.0,
       "price": 15990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/01/22MY_Z900RS-SE_BK3_Details-2-500x381.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1048,7 +1171,9 @@ const promotionScan = {
       "original": 19900.0,
       "price": 19400.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ZH2-black-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1062,7 +1187,9 @@ const promotionScan = {
       "original": 23990.0,
       "price": 21990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ZH2-se-black-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1076,7 +1203,9 @@ const promotionScan = {
       "original": 7390.0,
       "price": 7190.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/Kawasali-Eliminator-500-my24-grey-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1090,7 +1219,9 @@ const promotionScan = {
       "original": 9190.0,
       "price": 8990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2017/11/kawasaki-vulcan-s-650-black-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1104,7 +1235,9 @@ const promotionScan = {
       "original": 9490.0,
       "price": 9290.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2017/08/Kawasaki-vulcan-s-650-grey-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1118,7 +1251,9 @@ const promotionScan = {
       "original": 10850.0,
       "price": 10550.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2021/02/23MY_Vulcan_S_Performance_GY1_Rear-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1132,7 +1267,9 @@ const promotionScan = {
       "original": 11590.0,
       "price": 11190.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2021/02/kawasaki-vulcan-s-650-2022-se-tourer-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1146,7 +1283,9 @@ const promotionScan = {
       "original": 10990.0,
       "price": 10790.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/11/kawasaki-kle-650-2027-white-2-600x600-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1160,7 +1299,9 @@ const promotionScan = {
       "original": 14990.0,
       "price": 14590.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grey-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1174,7 +1315,9 @@ const promotionScan = {
       "original": 16900.0,
       "price": 16400.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grey-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1188,7 +1331,9 @@ const promotionScan = {
       "original": 17690.0,
       "price": 17190.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grand-tourer-grey-2-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1202,7 +1347,9 @@ const promotionScan = {
       "original": 18590.0,
       "price": 17990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/01/kawasaki-Versys-1100-SE-blue-1-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1216,7 +1363,9 @@ const promotionScan = {
       "original": 19590.0,
       "price": 18990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grand-tourer-grey-2-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1230,7 +1379,9 @@ const promotionScan = {
       "original": 20990.0,
       "price": 20490.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/01/Kawasaki-Versys-1100-SE-Grand-Tourer-blue-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1244,7 +1395,9 @@ const promotionScan = {
       "original": 5790.0,
       "price": 5690.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2018/09/kawasaki-ninja-125-a1-black-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1258,7 +1411,9 @@ const promotionScan = {
       "original": 5890.0,
       "price": 5790.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/11/Kawasaki-Ninja-125-SE-grey-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1272,7 +1427,9 @@ const promotionScan = {
       "original": 7390.0,
       "price": 7190.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/Kawasaki-ninja-500-black-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1286,7 +1443,9 @@ const promotionScan = {
       "original": 9190.0,
       "price": 8990.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2018/09/Kawasaki-ninja-650-2027-new-black-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1300,7 +1459,9 @@ const promotionScan = {
       "original": 9290.0,
       "price": 9190.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ninja-650-se-2027-new-grey-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1314,7 +1475,9 @@ const promotionScan = {
       "original": 9890.0,
       "price": 9690.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/kawasaki-ninja-zx4r-black-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1328,7 +1491,9 @@ const promotionScan = {
       "original": 10650.0,
       "price": 10450.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/kawasaki-ninja-zx4rr-grey-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1342,7 +1507,9 @@ const promotionScan = {
       "original": 14100.0,
       "price": 13800.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/kawasaki-ninja-zx6r-grey-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1356,7 +1523,9 @@ const promotionScan = {
       "original": 21200.0,
       "price": 20500.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ninja-zx-10r-green-1-1-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1370,7 +1539,9 @@ const promotionScan = {
       "original": 32400.0,
       "price": 30800.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2017/11/Kawasaki-ninja-zx-10RR-green-3-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1384,7 +1555,9 @@ const promotionScan = {
       "original": 33600.0,
       "price": 32900.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/10/kawasaki-ninja-h2-2027-grey-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1398,7 +1571,9 @@ const promotionScan = {
       "original": 37050.0,
       "price": 36050.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/10/kawasaki-ninja-h2-2027-carbon-2-500x500.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Kawasaki",
@@ -1412,7 +1587,9 @@ const promotionScan = {
       "original": 60800.0,
       "price": 58800.0,
       "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。"
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2016/12/ninja-h2r-2017-kawasaki-najbolje-cijene-500x375.jpg",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Honda",
