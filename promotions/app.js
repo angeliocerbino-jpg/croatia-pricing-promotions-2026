@@ -204,23 +204,36 @@ function renderBrands() {
   for (const type of new Set(allOffers.map((offer) => offer.type))) typeFilter.add(new Option(type));
 }
 
+const {promotionHeaders, promotionWidths} = window.dateExport;
+const promotionDate = scan.checkedOn;
+const currentPromotionSnapshot = {offers: allOffers};
+
+function promotionRow(offer, recordDate) {
+  return [offer.type, offer.title, recordDate, offer.start || '', offer.end || '', '克罗地亚',
+    brands[offer.brand]?.label || offer.brand, offer.model, window.dateExport.offerContent(offer, 'EUR', savings(offer)),
+    offer.screenshotUrl || '', offer.url];
+}
+
+window.dateExport.setup({
+  anchor: exportButton,
+  kind: 'promotions',
+  getCurrent: () => [[promotionDate, currentPromotionSnapshot]],
+  makeRows: (date, snapshot) => (snapshot.offers).map((offer) => promotionRow(offer, date)),
+  headers: promotionHeaders,
+  widths: promotionWidths,
+  links: [9, 10],
+  name: '克罗地亚摩托车促销'
+});
+
 exportButton.addEventListener('click', async () => {
   if (!visibleOffers.length) return;
   const selection = visibleOffers;
-  const headers = ['核对日期', '品牌', '活动名称', '活动类型', '适用车型', '状态', '对照价 EUR', '促销价 EUR', '优惠 EUR', '优惠幅度', '开始日期', '截止日期', '期限补充', '参与范围', '摘要', '克罗地亚语原文', '发布方', '原文链接', '价目表链接'];
-  const records = selection.map((offer) => {
-    const difference = savings(offer);
-    return [offer.checkedOn, brands[offer.brand].label, offer.title, offer.type, offer.model, offerStatus(offer),
-      offer.original, offer.price, difference, difference > 0 && offer.original > 0 ? percentage.format(difference / offer.original) : null,
-      offer.start || unlisted, offer.end || unlisted, offer.timing || '', offer.scope, offer.summary, offer.originalText || '',
-      offer.publisher, offer.url, offer.priceUrl || ''];
-  });
+  const records = selection.map((offer) => promotionRow(offer, offer.checkedOn || promotionDate));
   exportButton.disabled = true;
   download.hidden = true;
   downloadStatus.textContent = '正在生成 Excel…';
   try {
-    const blob = await window.createCatalogWorkbook(headers, records,
-      [15, 19, 36, 15, 36, 18, 15, 15, 15, 14, 15, 15, 23, 22, 58, 70, 26, 75, 65], [17, 18], '克罗地亚促销');
+    const blob = await window.createCatalogWorkbook(promotionHeaders, records, promotionWidths, [9, 10], '克罗地亚摩托车促销');
     if (downloadUrl) URL.revokeObjectURL(downloadUrl);
     downloadUrl = URL.createObjectURL(blob);
     download.href = downloadUrl;
@@ -237,7 +250,7 @@ exportButton.addEventListener('click', async () => {
 });
 
 for (const filter of [brandFilter, typeFilter, statusFilter, query]) filter.addEventListener('input', render);
-byId('checked-date').textContent = '最近扫描 ' + scan.checkedOn + ' · 下次计划 ' + scan.nextDate;
+byId('checked-date').textContent = '最近扫描 ' + scan.checkedOn + ' · 下次计划 ' + window.dateExport.nextDate(scan.checkedOn, 30);
 for (const source of scan.sources) {
   const state = source.status === 'ok' ? '本轮读取 ' + source.offers + ' 条' : '本轮读取失败，显示上次可核对记录';
   const item = element('li', '', brands[source.brand].label + ' · ' + state + ' ');

@@ -9,6 +9,8 @@
 <script defer src="scan-data.js"></script>
 <script defer src="photo-data.js"></script>
 <script defer src="../excel.js"></script>
+<link rel="stylesheet" href="../date-export.css">
+<script defer src="../date-export.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
@@ -34,7 +36,9 @@
   <section id="offers" class="wrap offers" aria-labelledby="offers-title">
     <div class="section-head">
       <div><h2 id="offers-title">活动明细</h2><p id="checked-date"></p></div>
-      <button class="button primary" id="export" type="button">导出 Excel <span aria-hidden="true">↓</span></button>
+      <div class="date-export-actions">
+        <button class="button primary" id="export" type="button">导出 Excel <span aria-hidden="true">↓</span></button>
+      </div>
     </div>
     <details class="scan-details" id="scan-details"><summary>本轮来源扫描结果</summary><ul id="scan-results"></ul></details>
     <details class="scan-details"><summary>扫描历史</summary><ul id="scan-history"></ul></details>

@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 8 * * *'
   workflow_dispatch:
+    inputs:
+      force_scan:
+        description: 'Run both scans now, even before their next scheduled date'
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency:
@@ -14,6 +19,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -22,13 +29,15 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y poppler-utils
           python -m pip install 'lxml>=5,<7'
+      - name: Archive current and earlier snapshots
+        run: python scripts/archive_export_dates.py promotions prices
       - name: Scan Croatia promotions
         id: promotions
         continue-on-error: true
         env:
-          EVENT_NAME: ${{ github.event_name }}
+          FORCE_SCAN: ${{ github.event_name == 'workflow_dispatch' && inputs.force_scan && '1' || '0' }}
         run: |
-          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+          if [ "$FORCE_SCAN" = "1" ]; then
             python scripts/scan_promotions.py --force
           else
             python scripts/scan_promotions.py
@@ -37,16 +46,18 @@ jobs:
         id: prices
         continue-on-error: true
         env:
-          EVENT_NAME: ${{ github.event_name }}
+          FORCE_SCAN: ${{ github.event_name == 'workflow_dispatch' && inputs.force_scan && '1' || '0' }}
         run: |
-          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+          if [ "$FORCE_SCAN" = "1" ]; then
             python scripts/scan_prices.py --force
           else
             python scripts/scan_prices.py
           fi
+      - name: Archive updated snapshots
+        run: python scripts/archive_export_dates.py promotions prices
       - name: Publish updated snapshots
         run: |
-          git add promotions/scan-data.js catalog.js
+          git add data/export-history promotions/scan-data.js catalog.js
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='promotion-scan[bot]' -c user.email='promotion-scan[bot]@users.noreply.github.com' commit -m 'Refresh Croatia prices and promotions'
           git push

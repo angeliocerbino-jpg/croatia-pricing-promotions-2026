@@ -341,8 +341,9 @@ def main():
     parser.add_argument('--force', action='store_true', help='Scan before the scheduled date.')
     args = parser.parse_args()
     previous = load_snapshot()
-    if not args.force and TODAY < date.fromisoformat(previous['nextDate']):
-        print('Next scan:', previous['nextDate'])
+    due = date.fromisoformat(previous['checkedOn']) + timedelta(days=30)
+    if not args.force and TODAY < due:
+        print('Next scan:', due)
         return
     with ThreadPoolExecutor(max_workers=7) as pool:
         batches = list(pool.map(scan_source, SOURCES.items()))
@@ -366,7 +367,7 @@ def main():
     history = [entry for entry in previous.get('history', []) if entry['date'] != TODAY.isoformat()]
     history.append(dict(date=TODAY.isoformat(), offers=len([r for r in offers.values() if not r.get('archived')]),
                         sources=len(SOURCES) - len(failed)))
-    snapshot = dict(checkedOn=TODAY.isoformat(), nextDate=(TODAY + timedelta(days=15)).isoformat(),
+    snapshot = dict(checkedOn=TODAY.isoformat(), nextDate=(TODAY + timedelta(days=30)).isoformat(),
                     sources=reports, offers=list(offers.values()), history=history[-24:])
     temporary = SNAPSHOT.with_suffix('.tmp')
     temporary.write_text(PREFIX + json.dumps(snapshot, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')

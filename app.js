@@ -242,14 +242,11 @@ function renderComparisonModels() {
 
 async function exportRows(selection, filename) {
   if (!selection.length) return;
-  const headers = ['车辆大类', '车型类别', '排量段', '登记车型', '登记量（台）', '段内份额', '段内车型排名', '当地价（EUR）', '报价版本', '报价口径', '来源', '报价链接', '核对日期', '备注'];
-  const data = selection.map((row) => [row.vehicle, row.category === 'SC' ? '踏板' : row.category, row.band, row.model,
-    row.units, percent.format(row.share), row.rank, row.quote?.price, row.quote?.version, row.quote?.kind,
-    row.quote?.publisher, row.quote?.url, row.quote ? (row.quote.checkedOn || checkedOn) : null, row.note]);
+  const data = selection.map((row) => priceExportRow(row, checkedOn));
   const download = byId('download');
   byId('export-status').textContent = '正在生成 Excel…';
   try {
-    const blob = await window.createCatalogWorkbook(headers, data, [14, 14, 15, 29, 15, 14, 16, 16, 35, 20, 25, 76, 15, 43], [11], '克罗地亚车型报价');
+    const blob = await window.createCatalogWorkbook(priceExportHeaders, data, priceExportWidths, [11], '克罗地亚车型报价');
     if (downloadUrl) URL.revokeObjectURL(downloadUrl);
     downloadUrl = URL.createObjectURL(blob);
     download.href = downloadUrl;
@@ -270,6 +267,26 @@ byId('coverage').textContent = rows.length + ' 个登记车型 · ' + rows.filte
 for (const id of ['band', 'query', 'sort']) byId(id).addEventListener('input', render);
 byId('removed').addEventListener('click', () => byId('removed-dialog').showModal());
 byId('restore-all').addEventListener('click', () => updateRemoved(null, false));
+const priceExportHeaders = ['车辆大类', '车型类别', '排量段', '登记车型', '登记量（台）', '段内份额', '段内车型排名', '当地价（EUR）', '报价版本', '报价口径', '来源', '报价链接', '核对日期', '备注'];
+const priceExportWidths = [14, 14, 15, 29, 15, 14, 16, 16, 35, 20, 25, 76, 15, 43];
+
+function priceExportRow(row, baselineDate) {
+  return [row.vehicle, row.category === 'SC' ? '踏板' : row.category, row.band, row.model,
+    row.units, percent.format(row.share), row.rank, row.quote?.price, row.quote?.version, row.quote?.kind,
+    row.quote?.publisher, row.quote?.url, row.quote ? (row.quote.checkedOn || baselineDate) : null, row.note];
+}
+
+window.dateExport.setup({
+  anchor: byId('export-all'),
+  kind: 'prices',
+  getCurrent: () => [[priceScan?.checkedOn || checkedOn, {rows, checkedOn}]],
+  makeRows: (date, snapshot) => snapshot.rows.map((row) => [date, ...priceExportRow(row, snapshot.checkedOn)]),
+  headers: ['采集日期', ...priceExportHeaders],
+  widths: [16, ...priceExportWidths],
+  links: [12],
+  name: '克罗地亚车型报价'
+});
+
 byId('export-all').addEventListener('click', () => exportRows(visibleRows(), '克罗地亚车型报价_全部'));
 byId('export-filtered').addEventListener('click', () => exportRows(matches(), '克罗地亚车型报价_筛选'));
 byId('compare-date').textContent = '见各车型报价核对日';
