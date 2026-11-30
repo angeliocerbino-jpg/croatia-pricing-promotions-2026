@@ -1,0 +1,10 @@
+{
+  "name": "cfmoto-croatia-market",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,39 @@
+name: Update Croatia promotions
+on:
+  schedule:
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: croatia-promotion-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scanner dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          python -m pip install 'lxml>=5,<7'
+      - name: Scan Croatia promotion sources
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            python scripts/scan_promotions.py --force
+          else
+            python scripts/scan_promotions.py
+          fi
+      - name: Publish updated snapshot
+        run: |
+          git add promotions/scan-data.js
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='promotion-scan[bot]' -c user.email='promotion-scan[bot]@users.noreply.github.com' commit -m 'Refresh Croatia promotions'
+          git push

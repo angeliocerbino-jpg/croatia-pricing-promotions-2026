@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="克罗地亚两轮车型登记数据、欧元报价与当地促销">
+<title>克罗地亚竞品价格图鉴</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="assets/model-photos.js"></script>
+<script defer src="excel.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner">
+  <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> CFMOTO <small>MARKET INTELLIGENCE</small></a>
+  <nav aria-label="页面导航"><a href="#catalog">车型报价</a><a href="#compare">价格对比</a><a href="promotions/index.html">促销动态 ↗</a></nav>
+</div></header>
+<main>
+  <section class="hero" aria-labelledby="main-heading"><div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> CROATIA / TWO-WHEEL MARKET</p>
+      <h1 id="main-heading">克罗地亚竞品价格图鉴</h1>
+      <p class="lead">2026 年 1–10 月登记车型与克罗地亚本地欧元报价。</p>
+      <div class="hero-actions"><a class="hero-button" href="#compare">开始比价</a><a class="hero-secondary" href="#catalog">浏览车型图鉴 ↓</a></div>
+    </div>
+    <div class="hero-visual"><img src="assets/hero.webp" alt="CFMOTO 450MT" fetchpriority="high"><span class="hero-caption">CFMOTO 450MT</span></div>
+  </div></section>
+  <section id="compare" class="wrap price-compare" aria-labelledby="compare-heading">
+    <div class="compare-heading"><div><h2 id="compare-heading">价格对比</h2><p class="muted">选择春风和竞品车型带入基准价，填写竞品新报价可测算春风目标价。</p></div><span class="compare-unit">当地币种 · EUR</span></div>
+    <div class="compare-fields">
+      <span aria-hidden="true"></span>
+      <label>春风车型<select id="own-model"></select></label>
+      <label>竞品车型<select id="rival-model"></select></label>
+      <span class="compare-row-label">基准报价<small id="compare-date"></small></span>
+      <label>春风基准价（EUR）<input type="number" min="0" step="0.01" id="own-price" placeholder="输入欧元价格"><small class="quote-version" id="own-version"></small></label>
+      <label>竞品基准价（EUR）<input type="number" min="0" step="0.01" id="rival-price" placeholder="输入欧元价格"><small class="quote-version" id="rival-version"></small></label>
+      <p id="compare-result" class="comparison" role="status"></p>
+      <span class="compare-row-label">目标报价<small>保持基准价差比例</small></span>
+      <div class="target-field"><span>春风目标价（EUR）</span><output id="compare-target" aria-live="polite">—</output></div>
+      <label>竞品新报价（EUR）<input type="number" min="0" step="0.01" id="rival-new-price" placeholder="输入竞品新报价"></label>
+      <p id="target-gap" class="comparison" role="status"></p>
+    </div>
+  </section>
+  <section id="catalog" class="wrap catalog" aria-labelledby="catalog-heading">
+    <div class="catalog-head">
+      <div><h2 id="catalog-heading">车型报价</h2><p class="muted" id="coverage"></p></div>
+      <div class="utilities"><button class="action-button" id="removed" type="button">已移除（0）</button><button class="action-button" id="export-all" type="button">导出全部</button><button class="action-button primary" id="export-filtered" type="button">导出当前筛选</button></div>
+    </div>
+    <div class="controls">
+      <div class="filter-line">
+        <div class="categories" id="categories" role="group" aria-label="车型类别"></div>
+        <label class="search"><span class="search-icon" aria-hidden="true"></span><input id="query" type="search" placeholder="搜索品牌或车型" aria-label="搜索品牌或车型"></label>
+      </div>
+      <div class="filter-line">
+        <label>排量段 <select id="band"></select></label>
+        <label class="sort"><span class="sr-only">排序</span><select id="sort"><option value="source">按 Excel 顺序</option><option value="units">登记量从高到低</option><option value="asc">价格从低到高</option><option value="desc">价格从高到低</option></select></label>
+      </div>
+    </div>
+    <div class="catalog-actions"><p id="results" aria-live="polite"></p><p id="export-status" aria-live="polite"></p><a id="download" hidden>下载 Excel</a></div>
+    <div id="groups" class="group-list"></div>
+    <noscript>请启用 JavaScript 查看车型、比价和导出 Excel。</noscript>
+  </section>
+</main>
+<dialog id="removed-dialog" aria-labelledby="removed-title">
+  <div class="dialog-head"><h3 id="removed-title">已移除车型</h3><form method="dialog"><button class="action-button">关闭</button></form></div>
+  <p class="muted">移除记录保存在当前浏览器。</p>
+  <ul id="removed-list"></ul>
+  <button id="restore-all" class="action-button" type="button">恢复全部</button>
+</dialog>
+<footer><div class="wrap footer-inner"><div><strong>克罗地亚竞品价格图鉴</strong><p>车辆分类、排量段和登记指标沿用 Excel。欧元报价附版本和来源。登记名称无法对应具体版本时，卡片保留原登记名，图片为已核对车型或明确标注的参考版本。</p></div><a href="promotions/index.html">查看促销动态 ↗</a></div></footer>
+</body>
+</html>
