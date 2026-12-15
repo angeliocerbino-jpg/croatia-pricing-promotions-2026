@@ -17,7 +17,7 @@ window.croatiaCatalog = {
         "price": 2800.0,
         "version": "Liberty 50 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -36,7 +36,7 @@ window.croatiaCatalog = {
         "price": 2700.0,
         "version": "SXR 50 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -55,7 +55,7 @@ window.croatiaCatalog = {
         "price": 2999,
         "version": "RayZR 125 2026",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -74,7 +74,7 @@ window.croatiaCatalog = {
         "price": 4500.0,
         "version": "SR GT 125 Euro 5+ 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -93,7 +93,7 @@ window.croatiaCatalog = {
         "price": 3889,
         "version": "NMAX 125 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -112,7 +112,7 @@ window.croatiaCatalog = {
         "price": 6999,
         "version": "XMAX 300 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -127,11 +127,11 @@ window.croatiaCatalog = {
       "rank": null,
       "quote": {
         "publisher": "Honda Hrvatska / Ruting",
-        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/11/CJENIK-HONDA-Kupci-01-2026.-EUR-BAZNE-CIJENE.pdf",
-        "price": 7690.0,
+        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/12/CJENIK-HONDA-Kupci-02-2026.-EUR.pdf",
+        "price": 7383.1,
         "version": "ADV 350 A / NF13A",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -150,7 +150,7 @@ window.croatiaCatalog = {
         "price": 7500.0,
         "version": "Aprilia SR GT 400 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -169,7 +169,7 @@ window.croatiaCatalog = {
         "price": 6100.0,
         "version": "Beverly 310 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -188,7 +188,7 @@ window.croatiaCatalog = {
         "price": 6498.0,
         "version": "368G / ZT368T-G",
         "kind": "现金价 · 含 PDV 和 PPMV",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -207,7 +207,7 @@ window.croatiaCatalog = {
         "price": 6490,
         "version": "450MT 2027",
         "kind": "活动页对照价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "官网现列 2027 款。网站标示的限时优惠另见促销页。"
     },
@@ -227,7 +227,7 @@ window.croatiaCatalog = {
         "price": 7151,
         "version": "KLE 500 A2 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -246,7 +246,7 @@ window.croatiaCatalog = {
         "price": 12299,
         "version": "Ténéré 700 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -273,11 +273,11 @@ window.croatiaCatalog = {
       "rank": null,
       "quote": {
         "publisher": "Honda Hrvatska / Ruting",
-        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/11/CJENIK-HONDA-Kupci-01-2026.-EUR-BAZNE-CIJENE.pdf",
-        "price": 10290.0,
+        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/12/CJENIK-HONDA-Kupci-02-2026.-EUR.pdf",
+        "price": 9500.3,
         "version": "NC750X DCT / NC 750 XD HSTC",
         "kind": "同系列参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "登记名含 XDS，官方价目表对应 NC 750 XD HSTC，后缀 S 的配置待核对。"
     },
@@ -297,7 +297,7 @@ window.croatiaCatalog = {
         "price": 6990,
         "version": "700MT ABS 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -316,7 +316,7 @@ window.croatiaCatalog = {
         "price": 8490,
         "version": "800MT Sport 2025",
         "kind": "同系列参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "登记未列版本。当地另有 Explore 与 Explore ES。"
     },
@@ -332,11 +332,11 @@ window.croatiaCatalog = {
       "rank": null,
       "quote": {
         "publisher": "Suzuki Antares Centar",
-        "url": "https://www.suzuki-antarescentar.hr/wp-content/uploads/2026/11/Moto-price-list-17.11.2026.pdf",
+        "url": "https://www.suzuki-antarescentar.hr/wp-content/uploads/2026/12/Moto-price-list-2026-11-17.pdf",
         "price": 9990.0,
         "version": "V-Strom 800 M6 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -355,7 +355,7 @@ window.croatiaCatalog = {
         "price": 10990,
         "version": "1000MT-X High Seat 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -374,7 +374,7 @@ window.croatiaCatalog = {
         "price": 8990,
         "version": "800MT-X Low Seat 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "当地 High Seat 2026 页面同为 €8,990。"
     },
@@ -394,7 +394,7 @@ window.croatiaCatalog = {
         "price": 5799,
         "version": "MT-125 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -413,7 +413,7 @@ window.croatiaCatalog = {
         "price": 3390,
         "version": "125NK ABS 2025",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -432,7 +432,7 @@ window.croatiaCatalog = {
         "price": 2990,
         "version": "CFLITE 250NK 2026",
         "kind": "同级车型参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "登记名只有 CF 250，参考 Excel 的 NK 分类提供当地 CFLITE 250NK 报价。"
     },
@@ -452,7 +452,7 @@ window.croatiaCatalog = {
         "price": 3690,
         "version": "300NK ABS 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -471,7 +471,7 @@ window.croatiaCatalog = {
         "price": 5390,
         "version": "450NK ABS 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -490,7 +490,7 @@ window.croatiaCatalog = {
         "price": 9099,
         "version": "MT-07 2026 手动标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -509,7 +509,7 @@ window.croatiaCatalog = {
         "price": 6590,
         "version": "675NK ABS 2026",
         "kind": "同系列参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "暂按 601–750cc NK 的 675NK 报价。登记名 NK 700 的型号代码仍待核对。"
     },
@@ -529,7 +529,7 @@ window.croatiaCatalog = {
         "price": 8531,
         "version": "Z 650 S A2 2026",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -548,7 +548,7 @@ window.croatiaCatalog = {
         "price": 12399,
         "version": "MT-09 2026 手动标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -567,7 +567,7 @@ window.croatiaCatalog = {
         "price": 11194,
         "version": "Z 900 2027 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -582,11 +582,11 @@ window.croatiaCatalog = {
       "rank": null,
       "quote": {
         "publisher": "Honda Hrvatska / Ruting",
-        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/11/CJENIK-HONDA-Kupci-01-2026.-EUR-BAZNE-CIJENE.pdf",
-        "price": 8980.0,
+        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/12/CJENIK-HONDA-Kupci-02-2026.-EUR.pdf",
+        "price": 8179.7,
         "version": "CB750 Hornet RH24A 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -605,7 +605,7 @@ window.croatiaCatalog = {
         "price": 8590,
         "version": "800NK Advanced 2026",
         "kind": "同系列参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "登记未列配置。当地官网所核实版本为 Advanced。"
     },
@@ -625,7 +625,7 @@ window.croatiaCatalog = {
         "price": 4990,
         "version": "250SR S World Champion Edition 2025",
         "kind": "同系列参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "登记未列配置。另有 CFLITE 250SR，报价有别。"
     },
@@ -645,7 +645,7 @@ window.croatiaCatalog = {
         "price": 3990,
         "version": "300SR ABS 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -664,7 +664,7 @@ window.croatiaCatalog = {
         "price": 7399,
         "version": "R3 2026 标准版",
         "kind": "2026 年 4 月指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "后续秋季价目表标注标准版售罄，保留已公布指导价。"
     },
@@ -684,7 +684,7 @@ window.croatiaCatalog = {
         "price": 5990,
         "version": "450SR ABS 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -699,11 +699,11 @@ window.croatiaCatalog = {
       "rank": null,
       "quote": {
         "publisher": "Honda Hrvatska / Ruting",
-        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/11/CJENIK-HONDA-Kupci-01-2026.-EUR-BAZNE-CIJENE.pdf",
-        "price": 12990.0,
+        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/12/CJENIK-HONDA-Kupci-02-2026.-EUR.pdf",
+        "price": 12432.93,
         "version": "CBR600RR PC69A",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -722,7 +722,7 @@ window.croatiaCatalog = {
         "price": 7368,
         "version": "Ninja 500 A2 2027 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -741,7 +741,7 @@ window.croatiaCatalog = {
         "price": 7580,
         "version": "675SR-R 2025",
         "kind": "同系列参考价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       },
       "note": "暂按 601–750cc Sport 的 675SR-R 报价。登记名 SR 700 的型号代码仍待核对。"
     },
@@ -761,7 +761,7 @@ window.croatiaCatalog = {
         "price": 14105,
         "version": "Ninja ZX-6R 2027",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -780,7 +780,7 @@ window.croatiaCatalog = {
         "price": 11599,
         "version": "R7 2026 标准版",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -799,7 +799,7 @@ window.croatiaCatalog = {
         "price": 4990,
         "version": "450CL-C 2026 标准版",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -834,11 +834,11 @@ window.croatiaCatalog = {
       "rank": null,
       "quote": {
         "publisher": "Honda Hrvatska / Ruting",
-        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/11/CJENIK-HONDA-Kupci-01-2026.-EUR-BAZNE-CIJENE.pdf",
-        "price": 7590.0,
+        "url": "https://honda.hr/motocikli/wp-content/uploads/2026/12/CJENIK-HONDA-Kupci-02-2026.-EUR.pdf",
+        "price": 7151.97,
         "version": "CMX 500 Rebel PC73A",
         "kind": "公开指导价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -877,13 +877,13 @@ window.croatiaCatalog = {
         "price": 3190,
         "version": "CFLITE 250 Dual 2026",
         "kind": "当地公开标价",
-        "checkedOn": "2026-11-30"
+        "checkedOn": "2026-12-15"
       }
     }
   ],
   "priceScan": {
-    "checkedOn": "2026-11-30",
-    "nextDate": "2026-12-15",
+    "checkedOn": "2026-12-15",
+    "nextDate": "2026-12-30",
     "matched": 43,
     "total": 45
   }
